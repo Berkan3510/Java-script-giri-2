@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+
+<script>
+    //koşullu ifadeler
+    let yas = 20;
+
+    if(yas >= 18)
+    {
+        console.log("Reşitsiniz.");
+    }
+    else{
+        console.log("Reşit değilsiniz");
+    }
+    
+    let not = 75;
+    if(not >= 90)
+    {
+        console.log("pekiyi");
+    }
+
+    else if(not >= 70)
+    {
+        console.log("iyi.");
+    }
+
+    else if(not >= 50)
+    {
+        console.log("orta");
+    }
+
+    else{
+        console.log("kaldınız.");
+    }
+
+    let gun = 3;
+    let gunAdi;
+
+    switch(gun)
+    {
+        case 1:
+        gunAdi = "Pazartesi";
+        break;
+        case 2:
+        gunAdi = "Salı;";
+        break;
+        case 3:
+        gunAdi = "çarşamba";
+        break;
+        case 4:
+        gunAdi = "Perşmbe";
+        break;
+        case 5:
+        gunAdi = "Cuma";
+        break;
+        default:
+            gunAdi = "Haftasonu";
+    }
+    console.log(gunAdi);
+
+    //Kullanıcı adım ve şifrem olcak. Eğer kullanıcı adım Ayşe ve şifrem 1234 ise giriş başarılı desin.
+    //Değilse kullanıcı adı ve şifren hatalı desin.
+   let kullanici_adi = "Ayşe";
+   let sifre = "1234";
+
+    if(kullanici_adi === "Ayşe" && sifre === "1234")
+    {
+        console.log("Giriş Başarılı")
+    }
+
+    else{
+        console.log("Giriş Başarısız")
+    }
+    //Eğer hava güneşliyse dışarı çıkalım yazsın, yağmurluysa şemsiyeni al yazsın karlıysa atkı tak yazsın 
+    //Hiçbiri değilse Hava durumunu bilmiyorum yazsın
+    let Hava_durumu = "yagmurlu";
+
+    if(Hava_durumu = "yagmurlu")
+    {
+        console.log("şemsiyeni al");
+    }
+    else if(Hava_durumu = "karlı")
+    {
+        console.log("Atkı tak");
+    }
+    else if(Hava_durumu = "gunesli")
+    {
+        console.log("Dışarı Çıkalım");
+    }
+    else{
+        console.log("Hava durumunu bilmiyorum");
+    }
+
+    let secim = 2;
+    switch(secim)
+    {
+        case 1:
+            console.log("1. Seçenek: Profil");
+            break;
+        case 2:
+            console.log("2. Seçenek: Ayarlar");
+            break;
+        case 3:
+            console.log("3. Seçenek: Çıkış");
+            break;
+        default:
+            console.log("Geçersiz seçim yaptınız");
+    }
+
+    let not1 = 72;
+    if(not1 >= 90)
+    {
+        console.log("AA");
+    }
+
+    else if(not1 >= 80)
+    {
+        console.log("BA");
+    }
+
+    else if(not1 >= 70)
+    {
+        console.log("BB");
+    }
+
+    else if(not1 >= 60)
+    {
+        console.log("CB")
+    }
+    else if(not1 >= 50)
+    {
+        console.log("CC")
+    }
+    else{
+        console.log("FF KALDINIZ");
+    }
+</script>
+</html>
